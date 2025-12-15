@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Bootstrap</title>
+    <title>Bootstrap Components</title>
     <!-- Required meta tags -->
     <meta charset="utf-8" />
     <meta
@@ -21,8 +21,10 @@
       <br />
       <h1 class="text-center">Hello, Bootstrap!</h1>
       <br />
-      <div class="container">
-        <h2 class="text-left">Accordion Component</h2>
+
+      <!-- Accordion Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Accordion Component</h2>
         <div class="accordion" id="accordionExample">
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingOne">
@@ -44,7 +46,8 @@
               data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                This is the first item's accordion body.
+                El acordion es uno de los componentes básicos de Bootstrap para
+                mostrar contenido
               </div>
             </div>
           </div>
@@ -68,78 +71,615 @@
               data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                This is the first item's accordion body.
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header" id="headingThree">
-              <button
-                class="accordion-button collapsed"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#collapseThree"
-                aria-expanded="true"
-                aria-controls="collapseThree"
-              >
-                Ejemplos
-              </button>
-            </h2>
-            <div
-              id="collapseThree"
-              class="accordion-collapse collapse"
-              aria-labelledby="headingThree"
-              data-bs-parent="#accordionExample"
-            >
-              <div class="accordion-body">
-                This is the first item's accordion body.
+                Muestra y oculta información que quiera el usuario según la
+                sección que le haga click.
               </div>
             </div>
           </div>
         </div>
       </div>
-      <br />
-      <div class="container">
+
+      <!-- Alert Component -->
+      <div class="container mb-5 pt-3 border-top">
         <h2>Alert Component</h2>
         <div class="alert alert-primary" role="alert">
-          <strong>¿Qué es?</strong>
+          <strong>¿Qué es?</strong> <br />
+          Es una alerta la cual puede ser activada de diferentes maneras según
+          el desarrollador necesite.
         </div>
         <div id="liveAlertPlaceholder"></div>
         <button type="button" class="btn btn-primary" id="liveAlertBtn">
           ¿Para que sirve?
         </button>
       </div>
-      <br />
-      <div class="container">
+
+      <!-- Breadcrumb Component -->
+      <div class="container mb-5 pt-3 border-top">
         <h2>Breadcrumb Component</h2>
         <nav class="breadcrumb">
           <a class="breadcrumb-item" href="#">¿Qué es?</a>
+          <a class="breadcrumb-item" href="#"
+            >Son pequeñas muestras de la jerarquia de una barra de navegacion</a
+          >
           <a class="breadcrumb-item" href="#">¿Para que sirve?</a>
+          <a class="breadcrumb-item" href="#"
+            >Son usados para poder mostrar la diferencia entre las opciones de
+            una barra de navegacion</a
+          >
         </nav>
       </div>
+
+      <!-- Button Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Button Component</h2>
+        <div class="alert alert-info" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Son elementos interactivos que permiten a los usuarios realizar
+          acciones o tomar decisiones.
+        </div>
+        <div class="mb-3">
+          <button type="button" class="btn btn-primary">Primary</button>
+          <button type="button" class="btn btn-secondary">Secondary</button>
+          <button type="button" class="btn btn-success">Success</button>
+          <button type="button" class="btn btn-danger">Danger</button>
+          <button type="button" class="btn btn-warning">Warning</button>
+          <button type="button" class="btn btn-info">Info</button>
+          <button type="button" class="btn btn-light">Light</button>
+          <button type="button" class="btn btn-dark">Dark</button>
+          <button type="button" class="btn btn-link">Link</button>
+        </div>
+        <div class="alert alert-success" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirven para ejecutar acciones como enviar formularios, abrir modales,
+          navegar entre páginas o cualquier interacción que requiera un clic del
+          usuario.
+        </div>
+      </div>
+
+      <!-- Card Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Card Component</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="card">
+              <div class="card-header">
+                <strong>¿Qué es?</strong>
+              </div>
+              <div class="card-body">
+                <p class="card-text">
+                  Es un contenedor flexible y extensible que puede mostrar
+                  contenido y opciones sobre un solo tema.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card">
+              <div class="card-header">
+                <strong>¿Para que sirve?</strong>
+              </div>
+              <div class="card-body">
+                <p class="card-text">
+                  Sirve para agrupar contenido relacionado como imágenes, texto,
+                  enlaces y botones en un contenedor visualmente atractivo y
+                  consistente.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Carousel Component</h2>
+        <div class="alert alert-warning" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es un componente para crear presentaciones deslizantes de contenido,
+          generalmente utilizado para galerías de imágenes.
+        </div>
+        <div id="carouselExample" class="carousel slide mb-3">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="d-block w-100 bg-primary text-white p-5 text-center">
+                Imagen 1 - Ejemplo
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="d-block w-100 bg-success text-white p-5 text-center">
+                Imagen 2 - Ejemplo
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="d-block w-100 bg-danger text-white p-5 text-center">
+                Imagen 3 - Ejemplo
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+        <div class="alert alert-info" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para mostrar múltiples elementos de contenido (imágenes, texto,
+          productos) de manera secuencial en un espacio limitado, como banners
+          promocionales o galerías de productos.
+        </div>
+      </div>
+
+      <!-- Dropdown Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Dropdown Component</h2>
+        <div class="alert alert-secondary" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es un menú contextual que se despliega al hacer clic en un botón o
+          enlace, mostrando una lista de opciones.
+        </div>
+        <div class="dropdown mb-3">
+          <button
+            class="btn btn-primary dropdown-toggle"
+            type="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Seleccionar opción
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+            <li><a class="dropdown-item" href="#">Opción 3</a></li>
+            <li><hr class="dropdown-divider" /></li>
+            <li><a class="dropdown-item" href="#">Opción separada</a></li>
+          </ul>
+        </div>
+        <div class="alert alert-success" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para organizar múltiples opciones en un espacio reducido,
+          agrupando acciones relacionadas y mejorando la organización de la
+          interfaz.
+        </div>
+      </div>
+
+      <!-- Modal Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Modal Component</h2>
+        <div class="alert alert-primary" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es una ventana emergente que se muestra sobre el contenido principal,
+          requiriendo interacción del usuario antes de volver a la página.
+        </div>
+        <button
+          type="button"
+          class="btn btn-primary mb-3"
+          data-bs-toggle="modal"
+          data-bs-target="#exampleModal"
+        >
+          Abrir Modal de ejemplo
+        </button>
+        <div class="alert alert-info" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para mostrar contenido importante sin navegar a otra página,
+          como formularios, confirmaciones, detalles adicionales o mensajes que
+          requieren atención inmediata.
+        </div>
+
+        <!-- Modal -->
+        <div
+          class="modal fade"
+          id="exampleModal"
+          tabindex="-1"
+          aria-labelledby="exampleModalLabel"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">
+                  Ejemplo de Modal
+                </h1>
+                <button
+                  type="button"
+                  class="btn-close"
+                  data-bs-dismiss="modal"
+                  aria-label="Close"
+                ></button>
+              </div>
+              <div class="modal-body">
+                Este es un ejemplo de ventana modal en Bootstrap. Se muestra
+                sobre el contenido principal.
+              </div>
+              <div class="modal-footer">
+                <button
+                  type="button"
+                  class="btn btn-secondary"
+                  data-bs-dismiss="modal"
+                >
+                  Cerrar
+                </button>
+                <button type="button" class="btn btn-primary">Aceptar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navbar Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Navbar Component</h2>
+        <div class="alert alert-dark" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es una barra de navegación responsiva que se coloca en la parte
+          superior de la página y contiene enlaces, formularios y otros
+          elementos.
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light mb-3">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#">MiSitio</a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarExample"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarExample">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Inicio</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Acerca de</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Contacto</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <div class="alert alert-secondary" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve como menú principal de navegación del sitio web, proporcionando
+          acceso a las diferentes secciones y adaptándose automáticamente a
+          diferentes tamaños de pantalla.
+        </div>
+      </div>
+
+      <!-- Progress Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Progress Component</h2>
+        <div class="alert alert-warning" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es una barra que muestra el progreso de una tarea o proceso, indicando
+          visualmente el porcentaje completado.
+        </div>
+        <div class="progress mb-3" style="height: 30px">
+          <div
+            class="progress-bar"
+            role="progressbar"
+            style="width: 25%"
+            aria-valuenow="25"
+            aria-valuemin="0"
+            aria-valuemax="100"
+          >
+            25%
+          </div>
+        </div>
+        <div class="progress mb-3" style="height: 30px">
+          <div
+            class="progress-bar bg-success"
+            role="progressbar"
+            style="width: 50%"
+            aria-valuenow="50"
+            aria-valuemin="0"
+            aria-valuemax="100"
+          >
+            50%
+          </div>
+        </div>
+        <div class="progress mb-3" style="height: 30px">
+          <div
+            class="progress-bar bg-info"
+            role="progressbar"
+            style="width: 75%"
+            aria-valuenow="75"
+            aria-valuemin="0"
+            aria-valuemax="100"
+          >
+            75%
+          </div>
+        </div>
+        <div class="progress" style="height: 30px">
+          <div
+            class="progress-bar bg-danger"
+            role="progressbar"
+            style="width: 100%"
+            aria-valuenow="100"
+            aria-valuemin="0"
+            aria-valuemax="100"
+          >
+            100%
+          </div>
+        </div>
+        <div class="alert alert-success mt-3" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para visualizar el avance de procesos como carga de archivos,
+          completado de formularios, instalaciones o cualquier tarea que tenga
+          un progreso medible.
+        </div>
+      </div>
+
+      <!-- Spinner Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Spinner Component</h2>
+        <div class="alert alert-info" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es un indicador visual que muestra que una operación está en proceso o
+          que se está cargando contenido.
+        </div>
+        <div class="mb-3">
+          <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <div class="spinner-border text-secondary" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <div class="spinner-border text-success" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <div class="spinner-border text-danger" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <div class="spinner-border text-warning" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <div class="spinner-border text-info" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <div class="spinner-border text-dark" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+        </div>
+        <div class="mb-3">
+          <div class="spinner-grow text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <div class="spinner-grow text-success" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <div class="spinner-grow text-danger" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+        </div>
+        <div class="alert alert-secondary" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para indicar al usuario que el sistema está procesando una
+          solicitud, cargando datos o realizando alguna operación que requiere
+          tiempo, mejorando la experiencia de usuario durante las esperas.
+        </div>
+      </div>
+
+      <!-- Toast Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Toast Component</h2>
+        <div class="alert alert-success" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es un componente de notificación ligero que aparece temporalmente,
+          generalmente en una esquina de la pantalla, sin interrumpir al
+          usuario.
+        </div>
+        <button type="button" class="btn btn-primary mb-3" id="toastBtn">
+          Mostrar Toast de ejemplo
+        </button>
+        <div class="alert alert-info" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para mostrar mensajes no críticos, confirmaciones de acciones o
+          notificaciones que no requieren interacción inmediata del usuario.
+        </div>
+
+        <!-- Toast Container -->
+        <div class="toast-container position-fixed bottom-0 end-0 p-3">
+          <div
+            id="liveToast"
+            class="toast"
+            role="alert"
+            aria-live="assertive"
+            aria-atomic="true"
+          >
+            <div class="toast-header">
+              <strong class="me-auto">Notificación</strong>
+              <small>Ahora mismo</small>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="toast"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="toast-body">
+              ¡Este es un ejemplo de toast en Bootstrap!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tooltip Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Tooltip Component</h2>
+        <div class="alert alert-warning" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es un pequeño mensaje emergente que aparece al pasar el cursor sobre
+          un elemento, proporcionando información adicional o explicaciones.
+        </div>
+        <div class="mb-3">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="top"
+            title="Tooltip en la parte superior"
+          >
+            Tooltip arriba
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="right"
+            title="Tooltip en el lado derecho"
+          >
+            Tooltip derecha
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="bottom"
+            title="Tooltip en la parte inferior"
+          >
+            Tooltip abajo
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-toggle="tooltip"
+            data-bs-placement="left"
+            title="Tooltip en el lado izquierdo"
+          >
+            Tooltip izquierda
+          </button>
+        </div>
+        <div class="alert alert-primary" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para proporcionar información contextual adicional sobre
+          elementos de la interfaz, como explicaciones de iconos, definiciones
+          de términos o instrucciones de uso, sin ocupar espacio permanente en
+          la pantalla.
+        </div>
+      </div>
+
+      <!-- Badge Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Badge Component</h2>
+        <div class="alert alert-danger" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es un pequeño indicador que se utiliza para resaltar información, como
+          notificaciones, conteos o etiquetas.
+        </div>
+        <div class="mb-3">
+          <h4>Ejemplo de título <span class="badge bg-primary">Nuevo</span></h4>
+          <button type="button" class="btn btn-primary">
+            Notificaciones <span class="badge bg-danger">4</span>
+          </button>
+          <span class="badge rounded-pill bg-success">Aprobado</span>
+          <span class="badge bg-warning text-dark">Pendiente</span>
+          <span class="badge bg-info">Información</span>
+          <span class="badge bg-dark">Etiqueta</span>
+        </div>
+        <div class="alert alert-success" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para destacar información importante como conteos de
+          notificaciones, estados de elementos, categorías o cualquier dato que
+          necesite ser resaltado visualmente dentro de un contexto.
+        </div>
+      </div>
+
+      <!-- Pagination Component -->
+      <div class="container mb-5 pt-3 border-top">
+        <h2>Pagination Component</h2>
+        <div class="alert alert-secondary" role="alert">
+          <strong>¿Qué es?</strong> <br />
+          Es un componente que divide el contenido en páginas y permite navegar
+          entre ellas mediante enlaces numerados.
+        </div>
+        <nav aria-label="Page navigation example" class="mb-3">
+          <ul class="pagination">
+            <li class="page-item">
+              <a class="page-link" href="#">Anterior</a>
+            </li>
+            <li class="page-item"><a class="page-link" href="#">1</a></li>
+            <li class="page-item active" aria-current="page">
+              <a class="page-link" href="#">2</a>
+            </li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item">
+              <a class="page-link" href="#">Siguiente</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="alert alert-info" role="alert">
+          <strong>¿Para que sirve?</strong> <br />
+          Sirve para navegar entre grandes conjuntos de contenido dividido en
+          páginas, como resultados de búsqueda, listados de productos o
+          artículos de blog, mejorando la organización y el rendimiento.
+        </div>
+      </div>
     </div>
+
+    <!-- Bootstrap JavaScript Libraries -->
+    <script src="./assets/bootstrap-5.3.8/js/bootstrap.min.js"></script>
+    <script>
+      // Alert script
+      const alertPlaceholder = document.getElementById("liveAlertPlaceholder");
+      const appendAlert = (message, type) => {
+        const wrapper = document.createElement("div");
+        wrapper.innerHTML = [
+          `<div class="alert alert-${type} alert-dismissible" role="alert">`,
+          `   <div>${message}</div>`,
+          '   <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>',
+          "</div>",
+        ].join("");
+
+        alertPlaceholder.append(wrapper);
+      };
+
+      const alertTrigger = document.getElementById("liveAlertBtn");
+      if (alertTrigger) {
+        alertTrigger.addEventListener("click", () => {
+          appendAlert(
+            "Le envia al usuario feedback de lo que ha hecho, este podiendo ser de exito, error, advertencia, etc...",
+            "success"
+          );
+        });
+      }
+
+      // Toast script
+      const toastTrigger = document.getElementById("toastBtn");
+      const toastLiveExample = document.getElementById("liveToast");
+
+      if (toastTrigger) {
+        const toastBootstrap = new bootstrap.Toast(toastLiveExample);
+        toastTrigger.addEventListener("click", () => {
+          toastBootstrap.show();
+        });
+      }
+
+      // Tooltip initialization
+      const tooltipTriggerList = document.querySelectorAll(
+        '[data-bs-toggle="tooltip"]'
+      );
+      const tooltipList = [...tooltipTriggerList].map(
+        (tooltipTriggerEl) => new bootstrap.Tooltip(tooltipTriggerEl)
+      );
+    </script>
   </body>
-  <!-- Bootstrap JavaScript Libraries -->
-  <script src="./assets/bootstrap-5.3.8/js/bootstrap.min.js"></script>
-  <script>
-    const alertPlaceholder = document.getElementById("liveAlertPlaceholder");
-    const appendAlert = (message, type) => {
-      const wrapper = document.createElement("div");
-      wrapper.innerHTML = [
-        `<div class="alert alert-${type} alert-dismissible" role="alert">`,
-        `   <div>${message}</div>`,
-        '   <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>',
-        "</div>",
-      ].join("");
-
-      alertPlaceholder.append(wrapper);
-    };
-
-    const alertTrigger = document.getElementById("liveAlertBtn");
-    if (alertTrigger) {
-      alertTrigger.addEventListener("click", () => {
-        appendAlert("Nice, you triggered this alert message!", "success");
-      });
-    }
-  </script>
 </html>
